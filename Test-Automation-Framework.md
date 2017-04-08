@@ -13,8 +13,9 @@ Welcome to the TestFramework wiki!
 
 **Architecture:**
 1. [Design Architecture](https://automatetheplanet.com/category/series/designarchitecture/)
-2. [Hybrid Framework](https://www.codeproject.com/Articles/1112814/Create-Hybrid-Test-Framework-Testing-Framework-D)
-3. [Improve Error Handing - Decorator Pattern](https://www.codeproject.com/Articles/1130243/Failed-Tests-nalysis-Decorator-Design-Pattern)
+2. [Automate the Planet](https://automatetheplanet.com/resources/)
+3. [Hybrid Framework](https://www.codeproject.com/Articles/1112814/Create-Hybrid-Test-Framework-Testing-Framework-D)
+4. [Improve Error Handing - Decorator Pattern](https://www.codeproject.com/Articles/1130243/Failed-Tests-nalysis-Decorator-Design-Pattern)
 
 **Practice Page:**
 1.  [Travel House](http://phptravels.com/demo/)
