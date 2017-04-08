@@ -17,4 +17,4 @@ Welcome to the TestFramework wiki!
 3. [Improve Error Handing - Decorator Pattern](https://www.codeproject.com/Articles/1130243/Failed-Tests-nalysis-Decorator-Design-Pattern)
 
 **Practice Page:**
-1. [Travel Booking Website](http://www.phptravels.net/)
+1.  [Travel House](http://phptravels.com/demo/)
