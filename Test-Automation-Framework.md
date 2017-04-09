@@ -16,6 +16,7 @@ Welcome to the TestFramework wiki!
 2. [Automate the Planet](https://automatetheplanet.com/resources/)
 3. [Hybrid Framework](https://www.codeproject.com/Articles/1112814/Create-Hybrid-Test-Framework-Testing-Framework-D)
 4. [Improve Error Handing - Decorator Pattern](https://www.codeproject.com/Articles/1130243/Failed-Tests-nalysis-Decorator-Design-Pattern)
+5. [Design Pattern in Automated Testing](https://www.codeproject.com/Articles/1020661/Strategy-Design-Pattern-in-Automation-Testing)
 
 **Practice Page:**
 1.  [Travel House](http://phptravels.com/demo/)
