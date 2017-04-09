@@ -20,3 +20,6 @@ Welcome to the TestFramework wiki!
 
 **Practice Page:**
 1.  [Travel House](http://phptravels.com/demo/)
+
+**Resources:**
+1. [Automate The Plantet](https://automatetheplanet.com/resources/)
